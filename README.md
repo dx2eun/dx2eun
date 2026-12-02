@@ -6,5 +6,5 @@ Back-End Developer at Gwangju Software Meister High School. Member of the-moment
 
 - **Languages:** Java, Kotlin
 - **Frameworks:** Spring, Next.js
-- **Database:** MySQL, SQL Lite
+- **Database:** MySQL, SQLLite
 - **Tools:** Docker
